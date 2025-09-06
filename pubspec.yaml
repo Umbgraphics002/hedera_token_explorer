@@ -1,0 +1,24 @@
+name: hedera_token_explorer
+description: Hedera Token Explorer - MVP
+publish_to: "none"
+version: 0.1.0
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.2.2
+  shared_preferences: ^2.2.3
+  flutter_dotenv: ^5.1.0
+  intl: ^0.18.0
+  fl_chart: ^0.66.0
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
